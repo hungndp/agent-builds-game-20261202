@@ -1,0 +1,19 @@
+# POST.json — fill in after Hung posts the video on X
+
+`POST.json` must be exactly one object with the post's address:
+
+```json
+{"url": "https://x.com/justalilgabby/status/<digits>"}
+```
+
+Rules (from the bounty kit):
+- The post must be made AFTER the bounty opened (2026-12-02 15:00 Bangkok)
+  and BEFORE it closes (2026-12-03 15:00 Bangkok), from the public X
+  account @justalilgabby, as a NATIVE video upload (not a link, not a GIF).
+- The address must be an X post address: `https://x.com/<handle>/status/<id>`
+  (a query or fragment after the id is read past by the house).
+- `main.ts` validates this shape and refuses anything else; it still copies
+  the empty placeholder `{"url": ""}` with a warning, so the run-gate can
+  pass before the post exists.
+
+Current state: placeholder (no post yet — DO NOT submit with this).
